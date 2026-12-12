@@ -111,3 +111,7 @@ a.video-box:hover img{transform:scale(1.02);filter:brightness(.85)}
 .play{position:absolute;left:50%;top:50%;width:74px;height:52px;margin:-26px 0 0 -37px;border-radius:12px;background:linear-gradient(180deg,rgba(243,244,246,.95),rgba(160,165,172,.95));box-shadow:0 4px 18px rgba(0,0,0,.5)}
 .play::after{content:"";position:absolute;left:29px;top:15px;border-style:solid;border-width:11px 0 11px 19px;border-color:transparent transparent transparent #0a0a0a}
 .yt-label{position:absolute;right:10px;bottom:10px;background:rgba(7,7,7,.8);color:var(--silver-hi);font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;padding:4px 9px;border:1px solid var(--line-strong)}
+
+/* Coming Soon label for books not yet in stores */
+.coming-soon{display:inline-block;border:1px solid var(--silver);color:var(--silver-hi);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;padding:6px 14px;margin:0 0 4px}
+.store-row .coming-soon{font-size:.66rem;padding:3px 10px;margin:0}
