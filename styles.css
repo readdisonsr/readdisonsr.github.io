@@ -115,3 +115,7 @@ a.video-box:hover img{transform:scale(1.02);filter:brightness(.85)}
 /* Coming Soon label for books not yet in stores */
 .coming-soon{display:inline-block;border:1px solid var(--silver);color:var(--silver-hi);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;padding:6px 14px;margin:0 0 4px}
 .store-row .coming-soon{font-size:.66rem;padding:3px 10px;margin:0}
+
+/* novels grid: two covers, centered */
+.novels-grid{grid-template-columns:repeat(2,minmax(0,260px));justify-content:center}
+@media (max-width:600px){.novels-grid{grid-template-columns:repeat(2,1fr)}}
