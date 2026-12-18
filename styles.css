@@ -119,3 +119,14 @@ a.video-box:hover img{transform:scale(1.02);filter:brightness(.85)}
 /* novels grid: two covers, centered */
 .novels-grid{grid-template-columns:repeat(2,minmax(0,260px));justify-content:center}
 @media (max-width:600px){.novels-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* "My Name Is" series name search */
+.name-search{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 14px;margin:0 auto 44px}
+.name-search[hidden]{display:none}
+.name-search label{color:var(--silver);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.name-search input{width:min(320px,100%);background:#0b0b0c;border:1px solid var(--line-strong);color:var(--silver-hi);font:inherit;font-size:.95rem;padding:10px 14px;border-radius:2px}
+.name-search input:focus{outline:none;border-color:var(--silver-hi);box-shadow:0 0 0 2px rgba(210,214,220,.18)}
+.name-search input::placeholder{color:var(--muted)}
+.name-count{flex-basis:100%;text-align:center;color:var(--muted);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;margin:0;min-height:1em}
+.name-empty{text-align:center;color:var(--muted);margin:10px 0 0}
+.grid .card[hidden]{display:none}
